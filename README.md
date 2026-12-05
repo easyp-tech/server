@@ -1,19 +1,17 @@
 # easyp-server
 
+> **Note:** `easyp-server` is the legacy Buf-compatible Git/Bitbucket module proxy. For remote Protobuf code generation and plugin hosting, see **[easyp-tech/service](https://github.com/easyp-tech/service)** and the public registry at **[plugins.easyp.tech](https://plugins.easyp.tech)**. EasyP v1 resolves Protobuf modules natively from Git (`protobuf.mod` / `protobuf.lock`) without a proxy server — see **[easyp.tech](https://easyp.tech)**.
+
 <!-- TOC -->
 * [easyp-server](#easyp-server)
-* [TODO:](#todo)
   * [Features](#features)
   * [Installation](#installation)
     * [Steps](#steps)
       * [Repository Setup](#repository-setup)
       * [Service Configuration](#service-configuration)
       * [`buf` configuration](#buf-configuration-)
+      * [Simple Health Check](#simple-health-check)
 <!-- TOC -->
-
-# TODO:
-
-* Elaborate on the roadmap
 
 A backward-compatible server for working with the CLI tool [buf](https://github.com/bufbuild/buf).
 
